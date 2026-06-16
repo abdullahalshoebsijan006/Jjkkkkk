@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexzo Hut | Premium Electronics & Gadgets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables & Global Styles */
+        :root { --primary: #ff4500; --secondary: #1a1a1a; --white: #ffffff; --gray: #f4f4f4; --text: #333; }
+        body { font-family: 'Outfit', sans-serif; margin: 0; background-color: var(--gray); color: var(--text); line-height: 1.6; }
+        
+        /* Navbar */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: var(--white); box-shadow: 0 5px 20px rgba(0,0,0,0.05); }
+        .logo { font-size: 28px; font-weight: 700; color: var(--primary); letter-spacing: -1px; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: var(--text); font-weight: 500; }
+
+        /* Banner Section */
+        .hero-section { height: 70vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('bg-image.jpg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .hero-section h1 { font-size: 60px; margin-bottom: 10px; }
+        .offer-tag { background: var(--primary); padding: 10px 30px; font-size: 22px; border-radius: 50px; }
+
+        /* Product Section */
+        .products-wrapper { padding: 80px 10%; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+        .product-card { background: var(--white); border-radius: 20px; overflow: hidden; padding: 20px; transition: 0.3s; }
+        .img-container { display: flex; gap: 10px; margin-bottom: 15px; }
+        .img-container img { width: 50%; height: 200px; object-fit: cover; border-radius: 10px; }
+        
+        /* Checkout & Delivery Logic Styling */
+        .checkout-section { padding: 80px 10%; background: white; }
+        .checkout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .form-control { width: 100%; padding: 15px; margin: 10px 0; border: 1px solid #ddd; border-radius: 10px; }
+        .shipping-info { background: #fff8f5; padding: 20px; border-left: 5px solid var(--primary); }
+
+        /* Footer */
+        footer { background: var(--secondary); color: white; padding: 60px 10%; text-align: center; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-bottom: 40px; }
+        footer a { color: #bbb; text-decoration: none; display: block; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Nexzo Hut</div>
+    <div class="nav-links"><a>Home</a> <a>Shop</a> <a>Cart 🛒</a></div>
+</nav>
+
+<section class="hero-section">
+    <h1>Nexzo Hut</h1>
+    <p>Smart Watch, Turbo Folding Fan, Sound Box, TWS & More</p>
+    <div class="offer-tag">30% OFF ON ALL ITEMS!</div>
+</section>
+
+<div class="products-wrapper">
+    <div class="product-grid" id="product-list">
+        <script>
+            for(let i=0; i<7; i++) {
+                document.write(`
+                <div class="product-card">
+                    <div class="img-container">
+                        <img src="gadget-a.jpg" alt="Gadget">
+                        <img src="gadget-b.jpg" alt="Gadget">
+                    </div>
+                    <h3>Premium Gadget ${i+1}</h3>
+                    <p>Experience the best quality features.</p>
+                    <button style="width:100%; padding:15px; background:#f0f0f0; border:none; margin:5px 0;">Add to Cart</button>
+                    <button style="width:100%; padding:15px; background:var(--primary); color:white; border:none;">Buy Now</button>
+                </div>`);
+            }
+        </script>
+    </div>
+</div>
+
+<section class="checkout-section">
+    <h2>Secure Checkout & Shipping</h2>
+    <div class="checkout-grid">
+        <div class="form">
+            <input type="text" class="form-control" placeholder="Customer Name">
+            <input type="text" class="form-control" placeholder="Customer Phone Number">
+            <textarea class="form-control" placeholder="Customer Address"></textarea>
+            <select class="form-control">
+                <option>Select Payment: Bkash / Nagad / Rocket (01656385646)</option>
+                <option>Cash on Delivery (Pay Courier Charge Only)</option>
+            </select>
+            <input type="text" class="form-control" placeholder="Transaction ID (if paid)">
+            <button style="width:100%; padding:20px; background:var(--secondary); color:white; border:none; cursor:pointer;">Confirm Order</button>
+        </div>
+        <div class="shipping-info">
+            <h3>Shipping Details</h3>
+            <p><strong>Inside Dhaka:</strong> 80 BDT</p>
+            <p><strong>Outside Dhaka:</strong> 130 BDT</p>
+            <p><em>*Note: For Cash on Delivery, only the courier charge must be paid in advance.</em></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div><h3>Nexzo Hut</h3></div>
+        <div><a href="#">Home</a><a href="#">About</a><a href="#">Terms & Conditions</a></div>
+        <div><a href="#">Shipping Policy</a><a href="#">Privacy Policy</a><a href="#">FAQ</a></div>
+    </div>
+    <p>Abdullah AL Shoeb — Founder & CEO | Rayhan Amin Rifat — Co-Founder</p>
+    <p>Contact: 01601-761487 | Created by Abdullah AL Shoeb</p>
+</footer>
+
+</body>
+</html>
